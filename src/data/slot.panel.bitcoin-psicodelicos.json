@@ -1,0 +1,19 @@
+{
+  "slot_id": "sat-panel-bitcoin-psicodelicos",
+  "slot_type": "panel",
+  "slot_time": "13:00",
+  "slot_day": "SÁBADO",
+  "talk_title": "Tecnologías de empoderamiento: Bitcoin y Psicodélicos",
+  "speakers": [
+    {
+      "name": "Soy Tierra Fertil",
+      "photo_path": "speakers/Soy_Tierra_Fertil.png",
+      "role": "speaker"
+    },
+    {
+      "name": "Guerrilla",
+      "photo_path": "speakers/Guerrilla.jpg",
+      "role": "speaker"
+    }
+  ]
+}

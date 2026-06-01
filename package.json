@@ -1,0 +1,22 @@
+{
+  "name": "bcc2026-stings",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build:charla": "remotion render src/index.ts StingCharlaVa out/sting_marcellus.mp4 --props=src/data/slot.charla.marcellus.json",
+    "build:panel": "remotion render src/index.ts StingPanel out/sting_ready_to_prepare.mp4 --props=src/data/slot.panel.readytoprepare.json"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.222",
+    "@remotion/renderer": "4.0.222",
+    "remotion": "4.0.222",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "typescript": "5.7.2"
+  }
+}

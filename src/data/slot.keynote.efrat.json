@@ -1,0 +1,14 @@
+{
+  "slot_id": "fri-keynote-efrat",
+  "slot_type": "keynote",
+  "slot_time": "09:30",
+  "slot_day": "VIERNES",
+  "talk_title": "The digital sovereign individual",
+  "speakers": [
+    {
+      "name": "Efrat Fenigson",
+      "photo_path": "speakers/Efrat_Fenigson.jpg",
+      "role": "speaker"
+    }
+  ]
+}

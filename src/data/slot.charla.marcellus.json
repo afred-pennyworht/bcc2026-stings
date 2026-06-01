@@ -1,0 +1,14 @@
+{
+  "slot_id": "fri-talk-marcellus-bip110",
+  "slot_type": "charla",
+  "slot_time": "12:35",
+  "slot_day": "VIERNES",
+  "talk_title": "BIP-110 y el fork de Bitcoin",
+  "speakers": [
+    {
+      "name": "Unhosted Marcellus",
+      "photo_path": "speakers/Unhosted_Marcellus.jpg",
+      "role": "speaker"
+    }
+  ]
+}

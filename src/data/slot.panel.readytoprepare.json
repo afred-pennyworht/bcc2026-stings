@@ -1,0 +1,13 @@
+{
+  "slot_id": "sat-panel-ready-to-prepare",
+  "slot_type": "panel",
+  "slot_time": "12:05",
+  "slot_day": "SÁBADO",
+  "talk_title": "Ready to Prepare",
+  "speakers": [
+    { "name": "Cryptosquid", "photo_path": "speakers/Cryptosquid.png", "role": "speaker" },
+    { "name": "Bebop",       "photo_path": "speakers/Bebop.png",       "role": "speaker" },
+    { "name": "Stoa Otter",  "photo_path": "speakers/Stoa_Otter.png",  "role": "speaker" },
+    { "name": "Entropy",     "photo_path": "speakers/Entropy.jpg",     "role": "moderator" }
+  ]
+}
